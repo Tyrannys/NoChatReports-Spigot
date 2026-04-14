@@ -1,7 +1,7 @@
 name: NoChatReports
 version: '${version}'
 main: '${group}.plugin.NoChatReports'
-api-version: 1.19
+api-version: 26.1
 authors: [ TCoded ]
 description: "Prevent message signatures from being sent to clients"
 website: "https://tcoded.com"

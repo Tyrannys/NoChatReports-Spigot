@@ -1,7 +1,7 @@
 package com.tcoded.nochatreports.nms;
 
 public enum NmsVersion {
-
+    v26_1 ("26_1(_[12])?(_build_.*)?"),
     v1_21_11 ("1_21_11"),
     v1_21_9 ("1_21_(9|10)"),
     v1_21_8 ("1_21_8"),

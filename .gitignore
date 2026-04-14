@@ -116,3 +116,7 @@ PluginPoliceFilter.java
 .gradle/
 build/
 *.ignore
+/.vscode
+/nms
+/nms
+/nms/common

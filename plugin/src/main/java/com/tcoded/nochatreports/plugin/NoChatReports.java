@@ -159,7 +159,9 @@ public final class NoChatReports extends JavaPlugin {
     @Override
     public void onDisable() {
 //        PacketEvents.getAPI().terminate();
-        this.nmsProvider.getChannelInjector().uninjectAll(this.getServer().getOnlinePlayers());
+        if (this.nmsProvider != null) {
+            this.nmsProvider.getChannelInjector().uninjectAll(this.getServer().getOnlinePlayers());
+        }
         HandlerList.unregisterAll(this);
     }
 
